@@ -1,0 +1,2 @@
+# Oxfmt reads this before loading the website's own configuration.
+/website/

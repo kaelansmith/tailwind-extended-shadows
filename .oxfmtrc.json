@@ -21,7 +21,6 @@
     "**/bun.lockb",
     "**/next-env.d.ts",
     "**/public/**",
-    "**/assets/**",
-    "website/**"
+    "**/assets/**"
   ]
 }
